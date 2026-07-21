@@ -1,4 +1,4 @@
-# prompt Claude Design System
+# Prompt Claude Design System
 
 Quero criar o novo site institucional da **TP Webmaster**, empresa localizada no **Rio de Janeiro, Brasil**.
 
@@ -47,7 +47,7 @@ Já possuo um Design System completo. Portanto, não crie novas cores, tipografi
 Quero um site que passe credibilidade desde o primeiro acesso e conduza naturalmente o visitante até a solicitação de um orçamento.
 
 
-# prompt-novamira
+# Prompt MCP Novamira
 
 Meu site utiliza **WordPress** com **Elementor**, e o plugin **Novamira** está instalado para funcionar como MCP entre o Claude e o WordPress.
 
